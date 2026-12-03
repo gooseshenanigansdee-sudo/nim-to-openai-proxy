@@ -80,7 +80,11 @@ const MODEL_MAPPING = {
   'gpt-4o': 'deepseek-ai/deepseek-v4-pro-0813',
   'mistral': 'mistralai/mistral-large-2-instruct', // was mistralai/mistral-large-3-675b-instruct-2512
   'mistral-turbo': 'nv-mistralai/mistral-nemo-12b-instruct', // was mistralai/mistral-medium-3.5-128b
-  'mistral-pro': 'mistralai/mistral-7b-instruct-v0.3', // was mistralai/mistral-small-4-119b-2603
+  'mistral-pro': 'mistralai/mistral-small-4-119b-2603',
+  'mistral-4': 'mistralai/mistral-small-4-119b-2603',
+  'mistral-large-4': 'mistralai/mistral-large-4-1t-a52b',
+  'mistralai/mistral-small-4-119b-2603': 'mistralai/mistral-small-4-119b-2603',
+  'mistralai/mistral-large-4-1t-a52b': 'mistralai/mistral-large-4-1t-a52b',
   'mistral-nemo': 'mistralai/mistral-nemotron',
   'mistral-fast': 'nvidia/mistral-nemo-minitron-8b-8k-instruct', // was mistralai/ministral-14b-instruct-2512
   'google-light': 'google/gemma-4-31b-it',
@@ -88,6 +92,7 @@ const MODEL_MAPPING = {
   'google-lighter': 'poolside/laguna-xs-2.1', // was google/gemma-3-4b-it
   'm3': 'minimaxai/minimax-m3'
 };
+
 
 // Used when an unrecognized alias is requested. Must point at a live model.
 const DEFAULT_MODEL = 'google/gemma-4-31b-it';
