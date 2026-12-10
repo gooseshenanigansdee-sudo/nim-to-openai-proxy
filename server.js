@@ -47,7 +47,7 @@ const REASONING_REQUEST_TIMEOUT_MS = Number(process.env.REASONING_REQUEST_TIMEOU
 const VALIDATION_TIMEOUT_MS = 15000;
 const MAX_BUFFER_SIZE = 1024 * 1024; // 1MB
 
-if (ENABLE_THINKING_MODE) console.log('[CONFIG] Thinking mode: ENABLED');
+if (ENABLE_THINKING_MODE) console.log('[CONFIG] Thinking mode: DISABLED');
 if (DEBUG_MODE) console.log('[CONFIG] Debug mode: ENABLED (verbose reasoning + fallback logging)');
 
 // ─── Config validation ──────────────────────────────────────────────────
